@@ -1,5 +1,6 @@
+num_list = sorted(list(map(int,input("Enter number with space").split())))
 target = int(input("Enter Number"))
-num_list = [2,3,4,5,6,7,8,9]
+#num_list = [2,3,4,5,6,7,8,9]
 left = 0
 right = len(num_list)-1
 
